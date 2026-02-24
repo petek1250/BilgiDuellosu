@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3"/>
+    <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+      <Color blue="f9" green="f9" red="f9" type="rgb"/>
+    </Property>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+    <SyntheticProperty name="generateCenter" type="boolean" value="false"/>
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" alignment="0" attributes="0">
+              <EmptySpace min="-2" pref="39" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                  <Component id="btnA" max="32767" attributes="0"/>
+                  <Component id="btnB" alignment="0" max="32767" attributes="0"/>
+                  <Component id="btnC" alignment="0" max="32767" attributes="0"/>
+                  <Component id="btnD" max="32767" attributes="0"/>
+                  <Component id="lblSoru" min="-2" pref="253" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace min="-2" pref="61" max="-2" attributes="0"/>
+              <Component id="jPanel1" min="-2" max="-2" attributes="0"/>
+              <EmptySpace max="32767" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" attributes="0">
+              <EmptySpace pref="47" max="32767" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="1" attributes="0">
+                      <Component id="lblSoru" min="-2" pref="130" max="-2" attributes="0"/>
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Component id="btnA" min="-2" pref="45" max="-2" attributes="0"/>
+                      <EmptySpace max="-2" attributes="0"/>
+                      <Component id="btnB" min="-2" pref="45" max="-2" attributes="0"/>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Component id="btnC" min="-2" pref="44" max="-2" attributes="0"/>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Component id="btnD" min="-2" pref="44" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="14" max="-2" attributes="0"/>
+                  </Group>
+                  <Group type="102" alignment="1" attributes="0">
+                      <Component id="jPanel1" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="17" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+          </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lblSoru">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="jLabel1"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnA">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="jButton1"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnAActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnB">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="jButton2"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnBActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnC">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="jButton3"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnCActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnD">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="jButton4"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnDActionPerformed"/>
+      </Events>
+    </Component>
+    <Container class="javax.swing.JPanel" name="jPanel1">
+      <Properties>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="cc" green="cc" red="cc" type="rgb"/>
+        </Property>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="16" style="1"/>
+        </Property>
+      </Properties>
+
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="0" attributes="0">
+                  <EmptySpace min="-2" pref="33" max="-2" attributes="0"/>
+                  <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                      <Component id="lblP5" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP4" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP3" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP2" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP1" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP15" alignment="0" pref="133" max="32767" attributes="0"/>
+                      <Component id="lblP14" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP13" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP12" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP11" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP10" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP9" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP8" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP7" alignment="0" max="32767" attributes="0"/>
+                      <Component id="lblP6" alignment="0" max="32767" attributes="0"/>
+                  </Group>
+                  <EmptySpace pref="75" max="32767" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="1" attributes="0">
+                  <EmptySpace min="-2" pref="26" max="-2" attributes="0"/>
+                  <Component id="lblP15" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace min="-2" pref="12" max="-2" attributes="0"/>
+                  <Component id="lblP14" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Component id="lblP13" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Component id="lblP12" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Component id="lblP11" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Component id="lblP10" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Component id="lblP9" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Component id="lblP8" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Component id="lblP7" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Component id="lblP6" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Component id="lblP5" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace max="32767" attributes="0"/>
+                  <Component id="lblP4" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Component id="lblP3" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Component id="lblP2" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                  <Component id="lblP1" min="-2" max="-2" attributes="0"/>
+                  <EmptySpace min="-2" pref="24" max="-2" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="lblP1">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="1-100 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP2">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="2-200 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP3">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="3-300 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP4">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="4-500 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP5">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="5-1000 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP6">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="6-2000 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP7">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="7-4000 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP8">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="8-8000 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP9">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="9-16000 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP10">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="10-32000 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP11">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="11-64000 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP12">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="12-125000 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP13">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="13-250000 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP14">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="14-500000 TL"/>
+          </Properties>
+        </Component>
+        <Component class="javax.swing.JLabel" name="lblP15">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="15-1000000 TL"/>
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+  </SubComponents>
+</Form>
